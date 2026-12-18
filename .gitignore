@@ -1,0 +1,22 @@
+# Local Terraform state & cache
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Sensitive variable files (commit *.tfvars.example only, or non-secret tfvars)
+*.auto.tfvars
+!environments/*.tfvars
+secrets.tfvars
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
